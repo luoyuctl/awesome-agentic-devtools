@@ -155,7 +155,7 @@ Create full-stack web applications from natural language descriptions.
 - ✅ **Cursor** - Free tier available  
 - ✅ **Claude.ai** - Free tier with limits
 - ✅ **Zed Editor** - Completely free and open source
-- ✅ **agenttrace** - Free and open source agent session inspection
+- ✅ **agenttrace** - Free and open-source agent session inspection
 
 ### Freemium Models
 - 🔄 **GitHub Copilot** - Free for students/OSS, $10/month individual
