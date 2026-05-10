@@ -126,6 +126,7 @@ Create full-stack web applications from natural language descriptions.
 | **[Applitools](https://applitools.com)** | Visual AI testing | Visual regression, cross-browser | Web/Mobile/Desktop |
 | **[Mabl](https://mabl.com)** | Intelligent test automation | Auto-healing, insights | Web applications |
 | **[Rainforest QA](https://rainforestqa.com)** | AI-assisted QA testing | No-code automation, crowdtesting | Web/Mobile |
+| **[agenttrace](https://github.com/luoyuctl/agenttrace)** | Local TUI for AI coding agent sessions | Cost, token, latency, and failure inspection | Cross-platform |
 
 ### Documentation
 
@@ -154,6 +155,7 @@ Create full-stack web applications from natural language descriptions.
 - ✅ **Cursor** - Free tier available  
 - ✅ **Claude.ai** - Free tier with limits
 - ✅ **Zed Editor** - Completely free and open source
+- ✅ **agenttrace** - Free and open source agent session inspection
 
 ### Freemium Models
 - 🔄 **GitHub Copilot** - Free for students/OSS, $10/month individual
